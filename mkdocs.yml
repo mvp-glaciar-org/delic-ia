@@ -1,0 +1,11 @@
+site_name: delic-ia
+site_description: delic-ia
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Configuration: configuration.md
+  - Deployment: deployment.md
+
+plugins:
+  - techdocs-core
